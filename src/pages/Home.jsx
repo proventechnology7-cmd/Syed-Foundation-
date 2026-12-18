@@ -55,7 +55,7 @@ function Counter({ target, suffix = "", duration = 1600 }) {
           requestAnimationFrame(tick);
         }
       },
-      { threshold: 0.4 }
+      { threshold: 0.1 }
     );
     io.observe(el);
     return () => io.disconnect();
@@ -290,7 +290,7 @@ export default function Home() {
               <p className="text-sm font-bold text-white sm:text-base">350+ students joined</p>
             </div>
             <p className="hero-anim mt-2 text-[13px] text-white/70 sm:mt-3 sm:text-sm" style={{ "--hero-delay": "0.54s" }}>
-              Next batch starts: <span className="font-bold text-gold-400">1 December 2026</span>
+              New Australian batch now enrolling: <span className="font-bold text-gold-400">free trial classes this week</span>
             </p>
           </div>
 
@@ -353,7 +353,7 @@ export default function Home() {
             </CardContent>
           </Card>
           <p className="mt-3 text-center text-sm text-stone-500">
-            Live 1-on-1 Quran classes — certified tutors available across US, Gulf & Australia time zones.
+            Live 1-on-1 Quran classes — Australian after-school times available: Sydney/Melbourne 4–8 PM, Brisbane 4–8 PM, Perth 4–8 PM.
           </p>
         </div>
       </section>
