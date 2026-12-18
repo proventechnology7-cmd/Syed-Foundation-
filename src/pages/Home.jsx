@@ -567,6 +567,31 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ============ FOUNDING FAMILIES ============ */}
+      <section className="py-10 sm:py-14">
+        <div className="container-x">
+          <Reveal>
+            <SectionHeading
+              eyebrow="Founding Families"
+              title="Now Welcoming Our First Families in Australia & the Gulf"
+              subtitle="We are opening a small number of places for founding families. Start with free trial classes, meet your teacher, and see the progress notes for yourself before you decide."
+            />
+          </Reveal>
+          <div className="mx-auto mt-8 grid max-w-5xl gap-5 sm:grid-cols-3">
+            {[
+              { title: "3 Free Trial Classes", text: "No card required. Your child meets the teacher and you see how the class feels before paying anything." },
+              { title: "Progress Note After Every Class", text: "Parents receive a short note after each lesson: what was covered, what improved, and what comes next." },
+              { title: "Parents Welcome to Sit In", text: "Sit in on the trial class, ask questions, and choose timings that fit your family in Australia or the Gulf." },
+            ].map((c) => (
+              <Card key={c.title} className="h-full p-6 card-lift">
+                <h3 className="text-base font-extrabold text-brand-950">{c.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-stone-600">{c.text}</p>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ============ TESTIMONIALS ============ */}
       <section className="py-10 sm:py-14">
         <div className="container-x">
