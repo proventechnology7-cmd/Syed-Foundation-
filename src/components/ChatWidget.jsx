@@ -82,8 +82,10 @@ export default function ChatWidget() {
       aria-label="Chat with us on WhatsApp"
     >
       {/* Floating WhatsApp button — tap goes straight to WhatsApp */}
-      <button
-        onClick={openWhatsApp}
+      <a
+        href={whatsappLink("Assalam o Alaikum! I want to know more about your online Quran classes.")}
+        target="_blank"
+        rel="noreferrer"
         aria-label="Chat with us on WhatsApp"
         className="group relative flex h-14 w-14 animate-bounce items-center justify-center overflow-visible rounded-full border-2 border-gold-500 bg-[#25D366] text-white shadow-[0_8px_28px_rgba(0,0,0,0.45)] transition-transform duration-300 hover:scale-110 active:scale-95"
       >
@@ -95,7 +97,7 @@ export default function ChatWidget() {
           </span>
         )}
         <span className="absolute inset-0 rounded-full border-2 border-gold-400/0 transition group-hover:border-gold-400/50" />
-      </button>
+      </a>
     </div>
   );
 }
