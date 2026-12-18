@@ -1,9 +1,7 @@
 /**
  * Central contact & brand configuration.
  *
- * NOTE: The WhatsApp number and email below are PLACEHOLDERS copied from the
- * source site the design was inspired by. Replace them with the academy's real
- * details before launch.
+ * WhatsApp number confirmed by the academy owner on 19 Dec 2026.
  */
 export const SITE = {
   name: "Syed Foundation Academy",

@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ChatWidget from "./components/ChatWidget";
 import StickyMobileCTA from "./components/StickyMobileCTA";
+import WhatsAppFloat from "./components/WhatsAppFloat";
 import ScrollProgress from "./components/ScrollProgress";
 import { LeadPopupProvider } from "./components/LeadPopupContext";
 import { BookingProvider } from "./components/BookingContext";
@@ -57,6 +58,7 @@ export default function App() {
         <Footer />
         <ChatWidget />
         <StickyMobileCTA />
+        <WhatsAppFloat />
       </div>
       </BookingProvider>
       </LeadPopupProvider>
