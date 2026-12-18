@@ -81,53 +81,14 @@ export default function ChatWidget() {
       )}
       aria-label="Chat with us on WhatsApp"
     >
-      {/* Greeting card */}
-      <div
-        className={cn(
-          "w-64 origin-bottom-right rounded-2xl border border-gold-500/60 bg-brand-950/95 p-4 shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-xl transition-all duration-300",
-          open ? "scale-100 opacity-100" : "pointer-events-none scale-90 opacity-0"
-        )}
-        role="dialog"
-        aria-hidden={!open}
-      >
-        <button
-          onClick={dismiss}
-          aria-label="Dismiss chat greeting"
-          className="absolute right-2 top-2 rounded-full p-1 text-white/60 transition hover:bg-white/10 hover:text-white"
-        >
-          <X className="h-4 w-4" />
-        </button>
-        <div className="flex items-center gap-2.5">
-          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-gold-500/70 bg-[#25D366] text-white">
-            <WhatsAppIcon className="h-5 w-5" />
-          </span>
-          <div>
-            <p className="text-sm font-bold text-gold-300">Assalam o Alaikum!</p>
-            <p className="flex items-center gap-1 text-[11px] text-emerald-200/90">
-              <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              Online — replies quickly
-            </p>
-          </div>
-        </div>
-        <p className="mt-2.5 text-[13px] leading-relaxed text-white/85">
-          Have questions about our courses or class timings? Chat with us right now — we usually reply within minutes.
-        </p>
-        <button
-          onClick={openWhatsApp}
-          className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-gold-500 px-4 py-2.5 text-sm font-bold text-brand-950 shadow-gold transition hover:bg-gold-400 active:scale-[0.98]"
-        >
-          <MessageCircle className="h-4 w-4" />
-          Chat on WhatsApp
-        </button>
-      </div>
-
-      {/* Floating avatar button */}
+      {/* Floating WhatsApp button — tap goes straight to WhatsApp */}
       <button
-        onClick={toggle}
-        aria-label={open ? "Close chat widget" : "Open chat widget"}
-        className="group relative flex h-14 w-14 items-center justify-center overflow-visible rounded-full border-2 border-gold-500 bg-[#25D366] text-white shadow-[0_8px_28px_rgba(0,0,0,0.45)] transition-transform duration-300 hover:scale-105 active:scale-95"
+        onClick={openWhatsApp}
+        aria-label="Chat with us on WhatsApp"
+        className="group relative flex h-14 w-14 animate-bounce items-center justify-center overflow-visible rounded-full border-2 border-gold-500 bg-[#25D366] text-white shadow-[0_8px_28px_rgba(0,0,0,0.45)] transition-transform duration-300 hover:scale-110 active:scale-95"
       >
-<WhatsAppIcon className="h-7 w-7" />
+<span className="absolute inset-0 animate-ping rounded-full bg-[#25D366] opacity-30" />
+        <WhatsAppIcon className="relative h-7 w-7" />
         {!seen && (
           <span className="absolute -right-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-red-500 px-1 text-[11px] font-bold text-white shadow">
             1
